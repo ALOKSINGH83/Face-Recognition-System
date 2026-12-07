@@ -1,0 +1,4 @@
+# Ignore personal face data
+dataset/
+*.yml
+labels.json
